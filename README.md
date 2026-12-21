@@ -5,7 +5,7 @@
 [![CI](https://github.com/KanadeK/bouquetbatch/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/bouquetbatch/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/bouquetbatch)](https://github.com/KanadeK/bouquetbatch/releases)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-315c4b)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-b64f68.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Stop silently double-booking stems.**
 
@@ -148,4 +148,4 @@ Contributions that improve the allocator's documented contract are welcome. Read
 
 ## License
 
-MIT
+MITNC-1.0
